@@ -63,6 +63,7 @@ class GymDashboard extends Component {
             name: "Members",
             res_model: "gym.member",
             view_mode: "list,kanban,form",
+            views: [[false, "list"], [false, "kanban"], [false, "form"]],
             domain: domain,
             context: {},
         });
@@ -79,6 +80,7 @@ class GymDashboard extends Component {
             name: "Memberships",
             res_model: "gym.membership",
             view_mode: "list,form",
+            views: [[false, "list"], [false, "form"]],
             domain: domain,
         });
     }
